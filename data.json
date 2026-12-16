@@ -172,6 +172,17 @@
       "phase": 4,
       "phaseStatus": "active",
       "publishedAt": "2026-12-16T02:09:39.528Z"
+    },
+    {
+      "id": "pmxphtstq729h",
+      "title": "Pencairan dana Termin 4",
+      "slug": "pencairan-dana-termin-4",
+      "cat": "Renovasi",
+      "date": "2026-12-11",
+      "excerpt": "Sebesar Rp. 25 juta untuk melanjutkan plafon dan Pengecatan.",
+      "cover": "",
+      "content": "Untuk melanjutkan renovasi, panitia kembali mencairkan dana dari rekening Infaq. Akan digunakan untuk melanjutkan pemasangan plafon dan pengecatan serta perlengkapan elektronik.&nbsp;",
+      "publishedAt": "2026-12-16T02:14:52.731Z"
     }
   ],
   "videos": [
@@ -222,5 +233,5 @@
     "kontakTelp": "0815-7887-9961",
     "kontakEmail": "renovasinurulhikmahnadri@gmail.com"
   },
-  "publishedAt": "2026-12-16T02:09:39.529Z"
+  "publishedAt": "2026-12-16T02:14:52.731Z"
 }
