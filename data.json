@@ -159,6 +159,19 @@
       "cover": "",
       "content": "<span style=\"font-size: 14px;\">Alhamdulillah pada hari ini, Jumat, 20 November 2026 sudah dicairkan Dana Renovasi Termin 3 dari rekening infaq. Dana akan digunakan untuk renovasi tahap berikutnya yaitu pemasangan plafon PVC sesuai dengan rencana kerja renovasi.</span>",
       "publishedAt": "2026-11-20T13:53:09.314Z"
+    },
+    {
+      "id": "pmxphmq7ox7iq",
+      "title": "Progress Pemasangan plafon",
+      "slug": "progress-pemasangan-plafon",
+      "cat": "Renovasi",
+      "date": "2026-12-11",
+      "excerpt": "Pemasangan plafon bangunan utama berjalan 75%. Sambil menunggu wiring kelistrikan dan audio dilanjutkan pemasangan plafon serambi masjid.&nb",
+      "cover": "https://disainbox.github.io/masjidnurulhikmah/fotos/pmxphmq7ox7iq.jpg",
+      "content": "Pemasangan plafon bangunan utama berjalan 75%. Sambil menunggu wiring kelistrikan dan audio dilanjutkan pemasangan plafon serambi masjid.&nbsp;",
+      "phase": 4,
+      "phaseStatus": "active",
+      "publishedAt": "2026-12-16T02:09:39.528Z"
     }
   ],
   "videos": [
@@ -209,5 +222,5 @@
     "kontakTelp": "0815-7887-9961",
     "kontakEmail": "renovasinurulhikmahnadri@gmail.com"
   },
-  "publishedAt": "2026-11-20T16:59:41.041Z"
+  "publishedAt": "2026-12-16T02:09:39.529Z"
 }
